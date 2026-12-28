@@ -25,6 +25,9 @@ By @proverbs31frau on Pinterest.
 - Ports and protocols
 - Tech career roadmap
 
+## Free PDF bundle
+[Download all 8 guides as one PDF](cliandcoffee-networking-devops-cheat-sheets.pdf)
+
 ## More
 - Pinterest: proverbs31frau
 - Other repos: [network-alarm-dashboard](https://github.com/Rouby-rgb/network-alarm-dashboard), [linux-scripts](https://github.com/Rouby-rgb/linux-scripts)
